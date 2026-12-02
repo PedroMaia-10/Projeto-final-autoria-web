@@ -91,7 +91,9 @@ body{
 }
 
 .cartao-jogo1,
-.cartao-jogo2 {
+.cartao-jogo2,
+.cartao-jogo3,
+.cartao-jogo4 {
     display: flex;
     background-color: #ffffff;
     border: 1px solid #d1d5db;
@@ -104,17 +106,22 @@ body{
 }
 
 .cartao-imagem-container1,
-.cartao-imagem-container2 {
+.cartao-imagem-container2,
+.cartao-imagem-container3,
+.cartao-imagem-container4 {
     position: relative;
-    width: 135px;
-    height: 195px;
+    width: 140px;
+    height: 210px;
     flex-shrink: 0;
-    border-radius: 8px;
+    border-radius: 20px;
     overflow: hidden;
+    object-fit: cover;
 }
 
 .cartao-img,
-.cartao-img2 {
+.cartao-img2,
+.cartao-img3,
+.cartao-img4 {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -122,7 +129,9 @@ body{
 }
 
 .selo-nota-jogo1,
-.selo-nota-jogo2 {
+.selo-nota-jogo2,
+.selo-nota-jogo3,
+.selo-nota-jogo4 {
     position: absolute;
     top: 8px;
     right: 8px;
@@ -135,7 +144,9 @@ body{
 }
 
 .cartao-conteudo1,
-.cartao-conteudo2 {
+.cartao-conteudo2,
+.cartao-conteudo3,
+.cartao-conteudo4 {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -143,7 +154,9 @@ body{
 }
 
 .titulo-jogo1,
-.titulo-jogo2 {
+.titulo-jogo2,
+.titulo-jogo3,
+.titulo-jogo4 {
    margin: 0 0 6px 0;
     font-size: 16px;
     font-weight: bold;
@@ -155,7 +168,9 @@ body{
 
 
 .info-jogo,
-.info-jogo2 {
+.info-jogo2,
+.info-jogo3,
+.info-jogo4 {
     margin: 2px 0;
     font-size: 12px;
     color: #4b5563;
@@ -163,12 +178,16 @@ body{
 }
 
 .recomendacao1,
-.recomendacao2 {
+.recomendacao2,
+.recomendacao3,
+.recomendacao4 {
     margin-top: 10px;
 }
 
 .titulo-recomendacao,
-.titulo-recomendacao2{
+.titulo-recomendacao2,
+.titulo-recomendacao3,
+.titulo-recomendacao4{
     margin: 0;
     font-size: 12px;
     font-weight: bold;
@@ -176,7 +195,9 @@ body{
 }
 
 .subtitulo-recomendacao,
-.subtitulo-recomendacao2 {
+.subtitulo-recomendacao2,
+.subtitulo-recomendacao3,
+.subtitulo-recomendacao4 {
     margin: 2px 0 0 0;
     font-size: 11px;
     color: #6b7280;
