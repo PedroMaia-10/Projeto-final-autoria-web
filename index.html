@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Game Reviews - Início</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
     <header>
@@ -23,7 +24,7 @@
             <ul class="lista">
                 <li>
                     <a href="perfil.html">
-                        <img class="foto-perfil" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqm-j3ExhAiKOtFLAcgBCA2zPQ82tDTZ0xScr5OrCQhw&s=10%22" alt="Foto de perfil">
+                        <img class="foto-perfil" src="imagens/foto de perfil.jpg" alt="Foto de perfil">
                     </a>
                 </li>
             </ul>
@@ -31,7 +32,7 @@
     </header>
 
     <main>
-        <h1>Lançamentos</h1>
+        <h1 id="titulo-lancamentos"> Lançamentos</h1>
         <hr>
         
         <div class="grade-lancamentos">
@@ -43,12 +44,14 @@
                 <div class="cartao-conteudo1">
                     <div>
                         <h3 class="titulo-jogo1">Big Walk</h3>
+                        <hr>
                             <p class="info-jogo"><strong>Desenvolvedora:</strong> House House</p>
                             <p class="info-jogo"><strong>Lançado em:</strong> 04/08/2026</p>
                             <p class="info-jogo"><strong>Plataformas:</strong> PC, PS5, Switch 2, Mac</p>
                             <div class="recomendacao1">
                                 <p class="titulo-recomendacao">Altamente recomendado</p>
                                 <p class="subtitulo-recomendacao">Baseado em 53k avaliações</p>
+                                <hr>
                             </div>
                         </div>
                         <button class="btn-analises">VER ANÁLISES</button>
@@ -63,12 +66,14 @@
                     <div class="cartao-conteudo2">
                         <div>
                             <h3 class="titulo-jogo2">Grand Theft Auto VI</h3>
+                            <hr>
                                 <p class="info-jogo2"><strong>Desenvolvedora:</strong> Rockstar Games</p>
                                 <p class="info-jogo2"><strong>Lançado em:</strong> 19/11/2026</p>
                                 <p class="info-jogo2"><strong>Plataformas:</strong> PS5, Xbox Series X|S</p>
                                 <div class="recomendacao2">
                                     <p class="titulo-recomendacao2">Extremamente recomendado</p>
                                     <p class="subtitulo-recomendacao2">Baseado em 893k+ avaliações</p>
+                                    <hr>
                                 </div>
                             </div>
                             <button class="btn-analises">VER ANÁLISES</button>
@@ -82,12 +87,14 @@
                     <div class="cartao-conteudo3">
                         <div>
                             <h3 class="titulo-jogo3">Fortnite: Battle Royale</h3>
+                            <hr>
                                 <p class="info-jogo3"><strong>Desenvolvedora:</strong> Epic Games</p>
                                 <p class="info-jogo3"><strong>Lançado em:</strong> 26/09/2017</p>
                                 <p class="info-jogo3"><strong>Plataformas:</strong> PC, PS5, Xbox Series X|S, Switch 2, Mobile</p>
                                 <div class="recomendacao3">
                                     <p class="titulo-recomendacao3">Extremamente recomendado</p>
                                     <p class="subtitulo-recomendacao3">Baseado em 507k+ avaliações</p>
+                                    <hr>
                                 </div>
                             </div>
                             <button class="btn-analises">VER ANÁLISES</button>
@@ -101,19 +108,21 @@
                     <div class="cartao-conteudo4">
                         <div>
                             <h3 class="titulo-jogo4">Hollow Knight: Silksong</h3>
+                            <hr>
                             <p class="info-jogo4"><strong>Desenvolvedora:</strong> Team Cherry</p>
                             <p class="info-jogo4"><strong>Lançado em:</strong> 04/09/2025</p>
                             <p class="info-jogo4"><strong>Plataformas:</strong> PC, PS4, PS5, Xbox One, Xbox Series X|S, Switch, Switch 2</p>
                             <div class="recomendacao4">
                                 <p class="titulo-recomendacao4">Extremamente recomendado</p>
                                 <p class="subtitulo-recomendacao4">Baseado em 211k+ avaliações</p>
+                                <hr>
                             </div>
                         </div>
                         <button class="btn-analises">VER ANÁLISES</button>
                     </div>
                 </div> 
             </div>
-                <h2>Avaliações em Destaque</h2>
+                <h2 id="titulo-avaliacoes"> Avaliações em Destaque</h2>
                 <hr>
 
                 <div class="Grade-avaliacoes-em-destaque">
@@ -125,12 +134,21 @@
                         <div class="destaque-conteudo">
                             <div>
                                 <h3 class="titulo-jogo5">Celeste</h3>
+                                <hr>
                                 <p class="info-jogo5"><strong>Desenvolvedora:</strong> Maddy Makes Games</p>
                                 <p class="info-jogo5"><strong>Lançado em:</strong> 25/01/2018</p>
                                 <p class="info-jogo5"><strong>Plataformas:</strong> PC, PS4, PS5, Xbox One, Xbox Series X|S, Switch</p>
                                 <div class="destaque-recomendacao">
                                     <p class="titulo-destaque-recomendacao">Extremamente recomendado</p>
                                     <p class="subtitulo-destaque-recomendacao">Baseado em 110k+ avaliações</p>
+                                    <div class="comentario-destaque">
+                                        <img src="imagens/foto de perfil.jpg" alt="Foto de perfil de @lucas_gamer" class="comentario-avatar">
+                                        <div class="comentario-conteudo">
+                                            <p class="comentario-autor">@lucas_gamer</p>
+                                            <p class="comentario-texto">"Trilha sonora absurda e gameplay que prende do começo ao fim."</p>
+                                         </div>
+                                    </div>
+                                    <hr>
                                 </div>
                             </div>
                             <button class="btn-analises">VER ANÁLISES</button>
@@ -138,18 +156,27 @@
                     </div>
                     <div class="Cartao-jogo-destaque2">
                         <div class="destaque-img2">
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMRSllDBmKamvLioo_ok5_cwKoYxFg5QdKlaMb11Q4Dta_-1Ytt-pToR4&s=10" alt="capa do jogo Undertale" class="cartao-destaque-img2">
+                            <img src="imagens/Undertale.jpg" alt="capa do jogo Undertale" class="cartao-destaque-img2">
                             <span class="selo-nota-jogo6">8.9</span>
                         </div>
                         <div class="destaque-conteudo2">
                             <div>
                                 <h3 class="titulo-jogo6">Undertale</h3>
+                                <hr>
                                 <p class="info-jogo6"><strong>Desenvolvedora:</strong> Toby Fox</p>
                                 <p class="info-jogo6"><strong>Lançado em:</strong> 15/09/2015</p>
                                 <p class="info-jogo6"><strong>Plataformas:</strong> PC, PS4, PS5, Xbox One, Xbox Series X|S, Switch, Mac</p>
                                 <div class="destaque-recomendacao2">
                                     <p class="titulo-destaque-recomendacao2">Extremamente recomendado</p>
                                     <p class="subtitulo-destaque-recomendacao2">Baseado em 133k+ avaliações</p>
+                                    <div class="comentario-destaque2">
+                                        <img src="imagens/foto de perfil.jpg" alt="Foto de perfil de @The_goat" class="comentario-avatar2">
+                                        <div class="comentario-conteudo2">
+                                            <p class="comentario-autor2">@The_goat</p>
+                                            <p class="comentario-texto2">"Jogo muito bom! o tempo passa e o sentimento de jogar isso nunca muda."</p>
+                                        </div>
+                                    </div>
+                                    <hr>
                                 </div>
                             </div>
                             <button class="btn-analises">VER ANÁLISES</button>
@@ -159,7 +186,7 @@
     </main>
 
             <footer>
-                <p>Game Reviews</p>
+                <h3>Game Reviews</h3>
                 <p>Seu espaço para descobrir e avaliar jogos.</p>
                 <p>Projeto desenvolvido para a disciplina de autoria web</p>
             </footer>
