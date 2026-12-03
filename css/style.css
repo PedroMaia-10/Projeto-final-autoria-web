@@ -88,7 +88,7 @@ body{
     display: flex;
     background-color: #ffffff;
     border: 1px solid #d1d5db;
-    border-radius: 12px;
+    border-radius: 20px;
     padding: 12px;
     gap: 14px;
     width: 390px;
@@ -313,25 +313,6 @@ body{
   margin: 4px 0 0 0;
   font-size: 13px;
   color: #6b7280;
-}
-
-.Cartao-jogo-destaque1 .btn-analises,
-.Cartao-jogo-destaque2 .btn-analises {
-  width: 100%;
-  margin-top: 12px;
-  padding: 10px 12px;
-  border: 1px solid #9ca3af;
-  border-radius: 6px;
-  background-color: #ffffff;
-  font-size: 13px;
-  font-weight: 700;
-  color: #1f2937;
-  cursor: pointer;
-}
-
-.Cartao-jogo-destaque1 .btn-analises:hover,
-.Cartao-jogo-destaque2 .btn-analises:hover {
-  background-color: #f3f4f6;
 }
 
 @media (max-width: 900px) {
