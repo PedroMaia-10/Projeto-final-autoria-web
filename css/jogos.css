@@ -18,11 +18,9 @@
     border-top: 1px solid #999999;
 }
 .conteudo-catalogo hr {
-    display: block;
     width: 100%;
-    border: none;
-    border-top: 1px solid #000000;
-    margin: 12px 0;
+    border: 1px solid #000000;
+    display:block;
 }
 
 .grade-catalogo {
