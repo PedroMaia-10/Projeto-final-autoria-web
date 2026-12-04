@@ -135,8 +135,7 @@ html{
 
 .selo-nota-jogo1,
 .selo-nota-jogo2,
-.selo-nota-jogo3,
-.selo-nota-jogo4 {
+.selo-nota-jogo3{
     position: absolute;
     top: 8px;
     right: 8px;
@@ -146,6 +145,18 @@ html{
     font-size: 13px;
     padding: 4px 7px;
     border-radius: 6px;
+}
+
+.selo-nota-jogo4{
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: orangered;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 4px 7px;
+  border-radius: 6px;
 }
 
 .cartao-conteudo1,
