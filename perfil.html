@@ -1,11 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Meu Perfil - GameReviews</title>
+    <link rel="stylesheet" href="css/perfil.css">
+    <script src="js/perfil.js" defer></script>
 </head>
 <body>
-    
+
+    <header>
+        <nav>
+            <h2>GameReviews</h2>
+
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="jogos.html">Jogos</a></li>
+                <li><a href="comunidade.html">Comunidade</a></li>
+            </ul>
+
+            <a href="perfil.html">
+                <img src="imagens/foto de perfil.jpg" alt="Foto de perfil">
+            </a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="perfil">
+            <img src="imagens/foto de perfil.jpg" alt="Foto do usuário">
+
+            <div>
+                <h1 id="nomeExibido">Meu Perfil</h1>
+                <p id="bioExibida">Conte um pouco sobre você!</p>
+            </div>
+        </section>
+
+        <section class="informacoes">
+            <h2>Meu perfil</h2>
+
+            <form id="formPerfil">
+
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" placeholder="Digite seu nome">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" placeholder="Digite seu e-mail">
+
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" placeholder="Digite seu telefone">
+
+                <label for="genero">Gênero de jogo favorito:</label>
+                <select id="genero">
+                    <option value="">Selecione</option>
+                    <option>Ação</option>
+                    <option>Aventura</option>
+                    <option>Corrida</option>
+                    <option>Esporte</option>
+                    <option>RPG</option>
+                    <option>Terror</option>
+                    <option>Estratégia</option>
+                </select>
+
+                <label for="plataforma">Plataforma favorita:</label>
+                <select id="plataforma">
+                    <option value="">Selecione</option>
+                    <option>PC</option>
+                    <option>PlayStation</option>
+                    <option>Xbox</option>
+                    <option>Nintendo</option>
+                    <option>Mobile</option>
+                </select>
+
+                <label for="bio">Sobre mim:</label>
+                <textarea id="bio" placeholder="Escreva um pouco sobre você..."></textarea>
+
+                <label class="checkbox">
+                    <input type="checkbox" id="novidades">
+                    Quero receber novidades sobre jogos.
+                </label>
+
+                <div class="botoes">
+                    <button type="submit">Salvar perfil</button>
+                    <button type="reset" class="limpar">Limpar</button>
+                </div>
+
+                <p id="mensagem"></p>
+
+            </form>
+        </section>
+
+        <section class="favoritos">
+            <h2>Meus jogos favoritos</h2>
+            <p>Você ainda não adicionou jogos favoritos.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>GameReviews - Projeto de Autoria Web</p>
+    </footer>
+
+
 </body>
 </html>
