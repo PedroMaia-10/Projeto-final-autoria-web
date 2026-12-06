@@ -1,11 +1,161 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Game Reviews - Comunidade</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/comunidade.css">
 </head>
 <body>
-    
+
+    <header>
+        <nav>
+            <ul class="links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="jogos.html">Jogos</a></li>
+                <li><a href="comunidade.html" aria-current="page">Comunidade</a></li>
+            </ul>
+
+            <form class="pesquisa">
+                <input type="text" id="busca" name="busca" placeholder="Pesquisar...">
+            </form>
+
+            <ul class="lista">
+                <li>
+                    <a href="perfil.html">
+                        <img class="foto-perfil" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqm-j3ExhAiKOtFLAcgBCA2zPQ82tDTZ0xScr5OrCQhw&s=10" alt="Foto de perfil">
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="comunidade">
+
+        <section class="comunidade-topo">
+            <h1>Comunidade</h1>
+            <p>Compartilhe suas opiniões, converse sobre jogos e conheça outros jogadores.</p>
+        </section>
+
+        <section class="criar-post">
+            <h2>O que você está jogando?</h2>
+
+            <form id="form-post">
+                <input type="text" id="nome-usuario" placeholder="Seu nome" required>
+
+                <select id="categoria-post">
+                    <option value="Geral">Geral</option>
+                    <option value="Aventura">Aventura</option>
+                    <option value="Ação">Ação</option>
+                    <option value="RPG">RPG</option>
+                    <option value="Terror">Terror</option>
+                </select>
+
+                <textarea id="texto-post" placeholder="Compartilhe sua opinião..." required></textarea>
+
+                <button type="submit">Publicar</button>
+            </form>
+        </section>
+
+        <section class="publicacoes">
+            <h2>Publicações recentes</h2>
+
+            <div class="filtros">
+                <button class="filtro ativo" data-categoria="Todos">Todos</button>
+                <button class="filtro" data-categoria="Aventura">Aventura</button>
+                <button class="filtro" data-categoria="Ação">Ação</button>
+                <button class="filtro" data-categoria="RPG">RPG</button>
+                <button class="filtro" data-categoria="Terror">Terror</button>
+            </div>
+
+            <input type="text" id="pesquisa-post" placeholder="Pesquisar publicações...">
+
+            <div id="lista-posts">
+
+                <article class="post" data-categoria="Aventura">
+                    <div class="post-info">
+                        <div>
+                            <h3>Pedro</h3>
+                            <span>Aventura</span>
+                        </div>
+                        <small>Publicação da comunidade</small>
+                    </div>
+
+                    <p>Red Dead Redemption 2 é simplesmente incrível! A história e o mundo aberto fazem o jogo ser uma experiência muito especial.</p>
+
+                    <div class="post-acoes">
+                        <button class="curtir">♡ <span>12</span> Curtidas</button>
+                        <button class="mostrar-comentarios">Comentar</button>
+                    </div>
+
+                    <div class="comentarios" hidden>
+                        <div class="lista-comentarios"></div>
+                        <form class="form-comentario">
+                            <input type="text" placeholder="Escreva um comentário..." required>
+                            <button type="submit">Enviar</button>
+                        </form>
+                    </div>
+                </article>
+
+                <article class="post" data-categoria="Terror">
+                    <div class="post-info">
+                        <div>
+                            <h3>Lucas</h3>
+                            <span>Terror</span>
+                        </div>
+                        <small>Publicação da comunidade</small>
+                    </div>
+
+                    <p>Resident Evil 4 Remake é muito bom! A ambientação e a jogabilidade deixam tudo ainda mais interessante.</p>
+
+                    <div class="post-acoes">
+                        <button class="curtir">♡ <span>8</span> Curtidas</button>
+                        <button class="mostrar-comentarios">Comentar</button>
+                    </div>
+
+                    <div class="comentarios" hidden>
+                        <div class="lista-comentarios"></div>
+                        <form class="form-comentario">
+                            <input type="text" placeholder="Escreva um comentário..." required>
+                            <button type="submit">Enviar</button>
+                        </form>
+                    </div>
+                </article>
+
+                <article class="post" data-categoria="RPG">
+                    <div class="post-info">
+                        <div>
+                            <h3>Mariana</h3>
+                            <span>RPG</span>
+                        </div>
+                        <small>Publicação da comunidade</small>
+                    </div>
+
+                    <p>The Witcher 3 tem uma das melhores histórias que já joguei. As missões secundárias também são excelentes!</p>
+
+                    <div class="post-acoes">
+                        <button class="curtir">♡ <span>15</span> Curtidas</button>
+                        <button class="mostrar-comentarios">Comentar</button>
+                    </div>
+
+                    <div class="comentarios" hidden>
+                        <div class="lista-comentarios"></div>
+                        <form class="form-comentario">
+                            <input type="text" placeholder="Escreva um comentário..." required>
+                            <button type="submit">Enviar</button>
+                        </form>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/comunidade.js"></script>
+
 </body>
 </html>
