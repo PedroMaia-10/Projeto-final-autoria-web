@@ -1,107 +1,250 @@
+
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Perfil - GameReviews</title>
+
+    <title>Game Reviews - Perfil</title>
+
+    <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/perfil.css">
+
     <script src="js/perfil.js" defer></script>
 </head>
+
 <body>
 
     <header>
-        <nav>
-            <h2>GameReviews</h2>
+        <nav aria-label="Menu principal">
+
+            <h2>Game Reviews</h2>
 
             <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="reviews.html">Reviews</a></li>
-                <li><a href="jogos.html">Jogos</a></li>
-                <li><a href="comunidade.html">Comunidade</a></li>
+                <li>
+                    <a href="index.html">Início</a>
+                </li>
+
+                <li>
+                    <a href="reviews.html">Reviews</a>
+                </li>
+
+                <li>
+                    <a href="jogos.html">Jogos</a>
+                </li>
+
+                <li>
+                    <a href="comunidade.html">Comunidade</a>
+                </li>
+
+                <li>
+                    <a href="perfil.html" aria-current="page">Perfil</a>
+                </li>
             </ul>
 
-            <a href="perfil.html">
-                <img src="imagens/foto de perfil.jpg" alt="Foto de perfil">
-            </a>
         </nav>
     </header>
 
-    <main class="container">
+    <main class="container-perfil">
 
-        <section class="perfil">
-            <img src="imagens/foto de perfil.jpg" alt="Foto do usuário">
+        <section class="perfil-apresentacao">
 
-            <div>
-                <h1 id="nomeExibido">Meu Perfil</h1>
-                <p id="bioExibida">Conte um pouco sobre você!</p>
-            </div>
+            <h1>Meu Perfil</h1>
+
+            <p>
+                Bem-vindo à sua área de usuário do Game Reviews!
+                Aqui você pode cadastrar suas informações e
+                compartilhar suas preferências sobre jogos.
+            </p>
+
         </section>
 
-        <section class="informacoes">
-            <h2>Meu perfil</h2>
+        <section class="dados-perfil">
 
-            <form id="formPerfil">
+            <h2>Informações pessoais</h2>
 
-                <label for="nome">Nome:</label>
-                <input type="text" id="nome" placeholder="Digite seu nome">
+            <form id="formPerfil" action="#" method="post">
 
-                <label for="email">E-mail:</label>
-                <input type="email" id="email" placeholder="Digite seu e-mail">
+                <fieldset>
 
-                <label for="telefone">Telefone:</label>
-                <input type="tel" id="telefone" placeholder="Digite seu telefone">
+                    <legend>Dados do usuário</legend>
 
-                <label for="genero">Gênero de jogo favorito:</label>
-                <select id="genero">
-                    <option value="">Selecione</option>
-                    <option>Ação</option>
-                    <option>Aventura</option>
-                    <option>Corrida</option>
-                    <option>Esporte</option>
-                    <option>RPG</option>
-                    <option>Terror</option>
-                    <option>Estratégia</option>
-                </select>
+                    <label for="nome">Nome completo:</label>
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome"
+                        minlength="3"
+                        maxlength="60"
+                        required
+                    >
 
-                <label for="plataforma">Plataforma favorita:</label>
-                <select id="plataforma">
-                    <option value="">Selecione</option>
-                    <option>PC</option>
-                    <option>PlayStation</option>
-                    <option>Xbox</option>
-                    <option>Nintendo</option>
-                    <option>Mobile</option>
-                </select>
+                    <label for="email">E-mail:</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="exemplo@email.com"
+                        required
+                    >
 
-                <label for="bio">Sobre mim:</label>
-                <textarea id="bio" placeholder="Escreva um pouco sobre você..."></textarea>
+                    <label for="senha">Senha:</label>
+                    <input
+                        type="password"
+                        id="senha"
+                        name="senha"
+                        placeholder="Crie uma senha"
+                        minlength="6"
+                        maxlength="20"
+                        required
+                    >
 
-                <label class="checkbox">
-                    <input type="checkbox" id="novidades">
-                    Quero receber novidades sobre jogos.
-                </label>
+                    <label for="telefone">Telefone:</label>
+                    <input
+                        type="tel"
+                        id="telefone"
+                        name="telefone"
+                        placeholder="(00) 00000-0000"
+                        pattern="[0-9() +\-]{10,20}"
+                        required
+                    >
 
-                <div class="botoes">
-                    <button type="submit">Salvar perfil</button>
-                    <button type="reset" class="limpar">Limpar</button>
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Preferências de jogos</legend>
+
+                    <label for="genero">Gênero favorito:</label>
+
+                    <select id="genero" name="genero" required>
+
+                        <option value="">Selecione uma opção</option>
+                        <option value="acao">Ação</option>
+                        <option value="aventura">Aventura</option>
+                        <option value="corrida">Corrida</option>
+                        <option value="esporte">Esporte</option>
+                        <option value="rpg">RPG</option>
+                        <option value="terror">Terror</option>
+                        <option value="estrategia">Estratégia</option>
+
+                    </select>
+
+                    <p>Qual plataforma você utiliza?</p>
+
+                    <label for="pc">
+                        <input
+                            type="radio"
+                            id="pc"
+                            name="plataforma"
+                            value="PC"
+                            required
+                        >
+                        PC
+                    </label>
+
+                    <label for="playstation">
+                        <input
+                            type="radio"
+                            id="playstation"
+                            name="plataforma"
+                            value="PlayStation"
+                        >
+                        PlayStation
+                    </label>
+
+                    <label for="xbox">
+                        <input
+                            type="radio"
+                            id="xbox"
+                            name="plataforma"
+                            value="Xbox"
+                        >
+                        Xbox
+                    </label>
+
+                    <label for="mobile">
+                        <input
+                            type="radio"
+                            id="mobile"
+                            name="plataforma"
+                            value="Mobile"
+                        >
+                        Mobile
+                    </label>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Sobre você</legend>
+
+                    <label for="biografia">
+                        Conte um pouco sobre você:
+                    </label>
+
+                    <textarea
+                        id="biografia"
+                        name="biografia"
+                        placeholder="Quais jogos você gosta? Conte um pouco sobre você..."
+                        minlength="5"
+                        maxlength="300"
+                        required
+                    ></textarea>
+
+                    <label for="novidades">
+                        <input
+                            type="checkbox"
+                            id="novidades"
+                            name="novidades"
+                            value="sim"
+                        >
+                        Quero receber novidades sobre jogos.
+                    </label>
+
+                </fieldset>
+
+                <div class="botoes-perfil">
+
+                    <button type="submit">
+                        Salvar perfil
+                    </button>
+
+                    <button type="reset">
+                        Limpar formulário
+                    </button>
+
                 </div>
 
-                <p id="mensagem"></p>
+                <div id="mensagem" aria-live="polite"></div>
 
             </form>
+
         </section>
 
-        <section class="favoritos">
+        <section class="jogos-favoritos">
+
             <h2>Meus jogos favoritos</h2>
-            <p>Você ainda não adicionou jogos favoritos.</p>
+
+            <p>
+                Aqui ficarão registrados seus jogos favoritos.
+            </p>
+
+            <ul>
+                <li>Nenhum jogo adicionado  ainda. <li>
+            </ul>
+
         </section>
 
     </main>
 
     <footer>
-        <p>GameReviews - Projeto de Autoria Web</p>
-    </footer>
 
+        <p>Game Reviews - Projeto de Autoria Web</p>
+
+    </footer>
 
 </body>
 </html>
