@@ -1,36 +1,42 @@
 
 .comunidade {
     max-width: 1100px;
+    width: 100%;
     margin: 40px auto;
     padding: 0 25px;
-    color: white;
+    box-sizing: border-box;
+    color: #1e293b;
 }
 
 .comunidade-topo {
-    margin-bottom: 35px;
-    color: black;
+    margin-bottom: 30px;
+    color: #1e293b;
 }
 
 .comunidade-topo h1 {
-    font-size: 32px;
-    margin-bottom: 10px;
+    font-size: 26px;
+    margin-bottom: 8px;
 }
 
 .comunidade-topo p {
-    color: #aaa;
+    color: #4b5563;
+    font-size: 14px;
 }
 
 .criar-post,
 .post {
-    background: #202331;
-    border: 1px solid #343849;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
     border-radius: 12px;
     padding: 22px;
     margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    font-family: Arial, sans-serif;
 }
 
 .criar-post h2,
 .publicacoes h2 {
+    color: #1e293b;
     font-size: 21px;
     margin-bottom: 20px;
 }
@@ -46,13 +52,21 @@
 #form-post textarea,
 #pesquisa-post,
 .form-comentario input {
-    background: #171923;
-    border: 1px solid #44475a;
+    background-color: #f9fafb;
+    border: 1px solid #d1d5db;
     border-radius: 8px;
     padding: 13px;
-    color: white;
+    color: #1f2937;
     font-family: Arial, sans-serif;
     outline: none;
+}
+
+#form-post input:focus,
+#form-post select:focus,
+#form-post textarea:focus,
+#pesquisa-post:focus,
+.form-comentario input:focus {
+    border-color: #8b5cf6;
 }
 
 #form-post textarea {
@@ -62,7 +76,7 @@
 
 #form-post button,
 .form-comentario button {
-    background: #8b5cf6;
+    background-color: #8b5cf6;
     color: white;
     border: none;
     padding: 12px;
@@ -73,7 +87,7 @@
 
 #form-post button:hover,
 .form-comentario button:hover {
-    background: #7444db;
+    background-color: #7444db;
 }
 
 .filtros {
@@ -84,9 +98,9 @@
 }
 
 .filtro {
-    background: #252837;
-    color: white;
-    border: 1px solid #44475a;
+    background-color: #ffffff;
+    color: #1f2937;
+    border: 1px solid #d1d5db;
     padding: 9px 17px;
     border-radius: 20px;
     cursor: pointer;
@@ -94,7 +108,8 @@
 
 .filtro:hover,
 .filtro.ativo {
-    background: #8b5cf6;
+    background-color: #8b5cf6;
+    color: white;
     border-color: #8b5cf6;
 }
 
@@ -113,20 +128,21 @@
 }
 
 .post-info h3 {
+    color: #1f2937;
     margin-bottom: 7px;
 }
 
 .post-info span {
-    color: #a78bfa;
+    color: #8b5cf6;
     font-size: 13px;
 }
 
 .post-info small {
-    color: #888;
+    color: #6b7280;
 }
 
 .post > p {
-    color: #ddd;
+    color: #4b5563;
     line-height: 1.6;
     margin-bottom: 20px;
 }
@@ -134,28 +150,28 @@
 .post-acoes {
     display: flex;
     gap: 20px;
-    border-top: 1px solid #343849;
+    border-top: 1px solid #e5e7eb;
     padding-top: 15px;
 }
 
 .post-acoes button {
     background: none;
     border: none;
-    color: #aaa;
+    color: #6b7280;
     cursor: pointer;
 }
 
 .post-acoes button:hover {
-    color: #a78bfa;
+    color: #8b5cf6;
 }
 
 .post-acoes .curtido {
-    color: #a78bfa;
+    color: #8b5cf6;
 }
 
 .comentarios {
     margin-top: 20px;
-    border-top: 1px solid #343849;
+    border-top: 1px solid #e5e7eb;
     padding-top: 15px;
 }
 
@@ -170,9 +186,13 @@
 }
 
 .lista-comentarios p {
-    color: #ccc;
+    color: #4b5563;
     font-size: 14px;
     margin-bottom: 12px;
+}
+
+.publicacoes {
+    color: #1e293b;
 }
 
 @media (max-width: 600px) {
@@ -188,7 +208,4 @@
     .form-comentario {
         flex-direction: column;
     }
-}
-.publicacoes{
-    color: black;
 }

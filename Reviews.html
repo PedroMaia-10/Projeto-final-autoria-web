@@ -1,11 +1,477 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Game Reviews - Reviews</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/reviews.css">
 </head>
 <body>
-    
+    <header>
+        <nav>
+            <ul class="links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="reviews.html" aria-current="page">Reviews</a></li>
+                <li><a href="jogos.html">Jogos</a></li>
+                <li><a href="comunidade.html">Comunidade</a></li>
+            </ul>
+
+            <form class="pesquisa">
+                <input type="text" id="busca" name="busca" placeholder="Pesquisar...">
+            </form>
+
+            <ul class="lista">
+                <li>
+                    <a href="perfil.html">
+                        <img class="foto-perfil" src="imagens/foto de perfil.jpg" alt="Foto de perfil">
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pagina-reviews">
+        <h1>Reviews</h1>
+        <h3 class="descricao-reviews">Confira nossas análises e descubra o que vale a pena jogar.</h3>
+        <hr>
+
+        <section class="destaque-review">
+            <h2>Análise em destaque</h2>
+
+            <div class="cartao-destaque-review">
+                <div class="imagem-destaque-review">
+                    <img src="imagens/red dead.jpg" alt="Capa de Red Dead Redemption 2">
+                    <span class="nota-review">9.8</span>
+                </div>
+
+                <div class="conteudo-destaque-review">
+                    <h3>Red Dead Redemption 2</h3>
+                    <p><strong>Gênero:</strong> Ação e aventura</p>
+                    <p><strong>Desenvolvedora:</strong> Rockstar Games</p>
+                    <p><strong>Plataformas:</strong> PC, PlayStation e Xbox</p>
+                    <hr>
+                    <p class="texto-review">
+                        Red Dead Redemption 2 apresenta um mundo aberto detalhado,
+                        com uma história envolvente, personagens marcantes e muita
+                        liberdade de exploração.
+                    </p>
+                    <p class="recomendacao-review">Extremamente recomendado</p>
+                    <p class="quantidade-review">Avaliação da equipe Game Reviews</p>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="lista-reviews">
+            <h2>Todas as análises</h2>
+
+            <div class="grade-reviews">
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrqq22vFW6ILO-EX_1Y6wplu4opPr0_wWejgrTYXmwwZ2A1lK7jyVZoeds&s=10" alt="Big Walk">
+                        <span class="nota-review">8.8</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Big Walk</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> House House</p>
+                        <p><strong>Gênero:</strong> Aventura</p>
+                        <p class="texto-review">Uma experiência cooperativa que valoriza a exploração e a interação entre jogadores.</p>
+                        <p class="recomendacao-review">Altamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJo4zYcnzBBBA43WrPAB4QZSvrbeZBafXg3RgYext4TUb3kPHF_y8bg5U&s=10" alt="Grand Theft Auto VI">
+                        <span class="nota-review">10</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Grand Theft Auto VI</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Rockstar Games</p>
+                        <p><strong>Gênero:</strong> Ação e aventura</p>
+                        <p class="texto-review">Um lançamento aguardado que promete um grande mundo aberto e muita liberdade.</p>
+                        <p class="recomendacao-review">Extremamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/The Legend of Zelda.jpg" alt="The Legend of Zelda Ocarina of Time Remake">
+                        <span class="nota-review">9.5</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>The Legend of Zelda: Ocarina of Time (Remake)</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Nintendo EPD</p>
+                        <p><strong>Gênero:</strong> Aventura</p>
+                        <p class="texto-review">Uma aventura clássica que retorna com uma nova apresentação e exploração.</p>
+                        <p class="recomendacao-review">Extremamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/Marvel Wolwerine.jpg" alt="Marvel's Wolverine">
+                        <span class="nota-review">7.2</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Marvel's Wolverine</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Insomniac Games</p>
+                        <p><strong>Gênero:</strong> Ação</p>
+                        <p class="texto-review">Uma aventura de ação protagonizada por Wolverine, com foco na experiência do personagem.</p>
+                        <p class="recomendacao-review">Extremamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxy7DjN8XEUNSHL1mkDJAu2nZGHrAKGbeC-bThbi_IzyDeARpxpToYTFY&s=10" alt="Celeste">
+                        <span class="nota-review">9.2</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Celeste</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Maddy Makes Games</p>
+                        <p><strong>Gênero:</strong> Plataforma</p>
+                        <p class="texto-review">Um jogo de plataforma desafiador, com ótima trilha sonora e uma história marcante.</p>
+                        <p class="recomendacao-review">Extremamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/Undertale.jpg" alt="Undertale">
+                        <span class="nota-review">8.9</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Undertale</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Toby Fox</p>
+                        <p><strong>Gênero:</strong> RPG</p>
+                        <p class="texto-review">Um RPG diferente, com personagens carismáticos, escolhas e uma trilha sonora marcante.</p>
+                        <p class="recomendacao-review">Extremamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/minecraft.jpg" alt="Minecraft">
+                        <span class="nota-review">9.2</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Minecraft</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Mojang Studios</p>
+                        <p><strong>Gênero:</strong> Aventura e sobrevivência</p>
+                        <p class="texto-review">Um jogo criativo que oferece liberdade para construir, explorar e sobreviver.</p>
+                        <p class="recomendacao-review">Extremamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/Subnautica.jpg" alt="Subnautica">
+                        <span class="nota-review">9.0</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Subnautica</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Unknown Worlds Entertainment</p>
+                        <p><strong>Gênero:</strong> Aventura e sobrevivência</p>
+                        <p class="texto-review">Uma experiência de exploração submarina que mistura descoberta e sobrevivência.</p>
+                        <p class="recomendacao-review">Recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/Horizon Zero Dawn.jpg" alt="Horizon Zero Dawn">
+                        <span class="nota-review">9.1</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Horizon Zero Dawn</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Guerrilla Games</p>
+                        <p><strong>Gênero:</strong> Ação e RPG</p>
+                        <p class="texto-review">Uma aventura em um mundo dominado por máquinas, com exploração e uma história interessante.</p>
+                        <p class="recomendacao-review">Recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/ragnarok.jpg" alt="God of War Ragnarök">
+                        <span class="nota-review">9.5</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>God of War Ragnarök</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Santa Monica Studio</p>
+                        <p><strong>Gênero:</strong> Ação e aventura</p>
+                        <p class="texto-review">Uma aventura com combates intensos, cenários impressionantes e uma história emocionante.</p>
+                        <p class="recomendacao-review">Extremamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/the last of us part 2.jpg" alt="The Last of Us Part II">
+                        <span class="nota-review">9.4</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>The Last of Us Part II</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Naughty Dog</p>
+                        <p><strong>Gênero:</strong> Ação e sobrevivência</p>
+                        <p class="texto-review">Uma narrativa marcante, com personagens complexos e jogabilidade envolvente.</p>
+                        <p class="recomendacao-review">Recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/marvel spider man 2.jpg" alt="Marvel's Spider-Man 2">
+                        <span class="nota-review">9.3</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Marvel's Spider-Man 2</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Insomniac Games</p>
+                        <p><strong>Gênero:</strong> Ação e aventura</p>
+                        <p class="texto-review">Uma aventura com movimentação fluida, combates dinâmicos e exploração de Nova York.</p>
+                        <p class="recomendacao-review">Muito recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/Ghost of Tsushima.jpg" alt="Ghost of Tsushima">
+                        <span class="nota-review">9.6</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Ghost of Tsushima</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Sucker Punch Productions</p>
+                        <p><strong>Gênero:</strong> Ação e aventura</p>
+                        <p class="texto-review">Uma aventura de mundo aberto com belos cenários e combates marcantes.</p>
+                        <p class="recomendacao-review">Muito recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/Uncharted 4.jpg" alt="Uncharted 4">
+                        <span class="nota-review">9.1</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Uncharted 4</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Naughty Dog</p>
+                        <p><strong>Gênero:</strong> Ação e aventura</p>
+                        <p class="texto-review">Uma aventura cinematográfica com exploração, enigmas e personagens marcantes.</p>
+                        <p class="recomendacao-review">Recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/elden ring.jpg" alt="Elden Ring">
+                        <span class="nota-review">9.7</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Elden Ring</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> FromSoftware</p>
+                        <p><strong>Gênero:</strong> RPG de ação</p>
+                        <p class="texto-review">Um enorme mundo para explorar, com desafios, criaturas diferentes e muitas possibilidades.</p>
+                        <p class="recomendacao-review">Extremamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/cyberpunk 2077.jpg" alt="Cyberpunk 2077">
+                        <span class="nota-review">9.0</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Cyberpunk 2077</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> CD Projekt Red</p>
+                        <p><strong>Gênero:</strong> RPG de ação</p>
+                        <p class="texto-review">Um RPG em mundo aberto com grande liberdade, personalização e uma cidade cheia de detalhes.</p>
+                        <p class="recomendacao-review">Extremamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/The Witcher 3 Wild Hunt.jpg" alt="The Witcher 3 Wild Hunt">
+                        <span class="nota-review">9.8</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>The Witcher 3: Wild Hunt</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> CD Projekt Red</p>
+                        <p><strong>Gênero:</strong> RPG de ação</p>
+                        <p class="texto-review">Um RPG com uma história envolvente, missões variadas e um mundo cheio de descobertas.</p>
+                        <p class="recomendacao-review">Extremamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/Hogwarts Legacy.jpg" alt="Hogwarts Legacy">
+                        <span class="nota-review">8.8</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Hogwarts Legacy</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Avalanche Software</p>
+                        <p><strong>Gênero:</strong> RPG de ação</p>
+                        <p class="texto-review">Uma aventura no universo de Harry Potter, com exploração e possibilidades de personalização.</p>
+                        <p class="recomendacao-review">Extremamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/resident evil 4.jpg" alt="Resident Evil 4">
+                        <span class="nota-review">9.5</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Resident Evil 4</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Capcom</p>
+                        <p><strong>Gênero:</strong> Terror e ação</p>
+                        <p class="texto-review">Uma experiência de ação e suspense com ótima ambientação e jogabilidade envolvente.</p>
+                        <p class="recomendacao-review">Extremamente recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/Resident Evil Village.jpg" alt="Resident Evil Village">
+                        <span class="nota-review">9.1</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Resident Evil Village</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Capcom</p>
+                        <p><strong>Gênero:</strong> Terror e ação</p>
+                        <p class="texto-review">Uma aventura de suspense com cenários variados, exploração e momentos de tensão.</p>
+                        <p class="recomendacao-review">Muito recomendado</p>
+                    </div>
+                </article>
+
+                <article class="cartao-review">
+                    <div class="imagem-review">
+                        <img src="imagens/Silent Hill 2.jpg" alt="Silent Hill 2">
+                        <span class="nota-review">9.4</span>
+                    </div>
+                    <div class="conteudo-review">
+                        <h3>Silent Hill 2</h3>
+                        <hr>
+                        <p><strong>Desenvolvedora:</strong> Bloober Team</p>
+                        <p><strong>Gênero:</strong> Terror psicológico</p>
+                        <p class="texto-review">Uma experiência de terror psicológico com atmosfera marcante e narrativa envolvente.</p>
+                        <p class="recomendacao-review">Recomendado</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="criterios-review">
+            <h2>Como avaliamos os jogos?</h2>
+            <p>Nossas análises consideram diferentes aspectos para apresentar uma avaliação geral de cada jogo.</p>
+
+            <div class="grade-criterios">
+                <div class="cartao-criterio">
+                    <h3>Gráficos</h3>
+                    <p>Qualidade visual, cenários e detalhes.</p>
+                </div>
+
+                <div class="cartao-criterio">
+                    <h3>Jogabilidade</h3>
+                    <p>Controles, mecânicas e experiência de jogo.</p>
+                </div>
+
+                <div class="cartao-criterio">
+                    <h3>História</h3>
+                    <p>Narrativa, personagens e desenvolvimento.</p>
+                </div>
+
+                <div class="cartao-criterio">
+                    <h3>Trilha sonora</h3>
+                    <p>Músicas e efeitos sonoros.</p>
+                </div>
+            </div>
+        </section>
+
+<section class="avaliacoes-usuarios">
+    <h2>Avaliações dos usuários</h2>
+    <p>Veja o que os jogadores estão achando dos seus jogos favoritos.</p>
+
+    <div class="grade-avaliacoes">
+
+        <article class="cartao-avaliacao">
+            <div class="usuario-avaliacao">
+                <h3>Pedro</h3>
+                <span>★★★★★</span>
+            </div>
+            <p class="jogo-avaliado">Red Dead Redemption 2</p>
+            <p>Um dos melhores jogos que já joguei. O mundo é muito detalhado e a história prende do começo ao fim.</p>
+            <strong>Nota: 10/10</strong>
+        </article>
+
+        <article class="cartao-avaliacao">
+            <div class="usuario-avaliacao">
+                <h3>Lucas</h3>
+                <span>★★★★★</span>
+            </div>
+            <p class="jogo-avaliado">Minecraft</p>
+            <p>É um jogo muito divertido, principalmente com amigos. A liberdade para construir e explorar é incrível.</p>
+            <strong>Nota: 9/10</strong>
+        </article>
+
+        <article class="cartao-avaliacao">
+            <div class="usuario-avaliacao">
+                <h3>Mariana</h3>
+                <span>★★★★☆</span>
+            </div>
+            <p class="jogo-avaliado">The Witcher 3</p>
+            <p>A história é excelente e o mundo é muito interessante. As missões secundárias também são muito boas.</p>
+            <strong>Nota: 9/10</strong>
+        </article>
+
+        <article class="cartao-avaliacao">
+            <div class="usuario-avaliacao">
+                <h3>Gabriel</h3>
+                <span>★★★★★</span>
+            </div>
+            <p class="jogo-avaliado">God of War Ragnarök</p>
+            <p>Combates muito bons, gráficos incríveis e uma história emocionante. Vale muito a pena jogar.</p>
+            <strong>Nota: 10/10</strong>
+        </article>
+
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <h3>Game Reviews</h3>
+        <p>Seu espaço para descobrir e avaliar jogos.</p>
+        <p>Projeto desenvolvido para a disciplina de Autoria Web.</p>
+    </footer>
 </body>
 </html>
