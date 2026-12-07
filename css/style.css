@@ -341,9 +341,9 @@ html{
     grid-template-columns: 1fr;
   }
 
-  .destaque-img,
-  .destaque-img2 {
-    flex-basis: 160px;
+.destaque-img,
+.destaque-img2 {
+  flex-basis: 160px;
   }
 }
 
