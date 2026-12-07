@@ -1,211 +1,160 @@
-
-.comunidade {
-    max-width: 1100px;
-    width: 100%;
-    margin: 40px auto;
-    padding: 0 25px;
-    box-sizing: border-box;
-    color: #1e293b;
+.comunidade { 
+    max-width: 1100px; 
+    width: 100%; 
+    margin: 40px auto; 
+    padding: 0 25px; 
+    box-sizing: border-box; 
+    color: var(--cor-titulo); 
 }
 
-.comunidade-topo {
-    margin-bottom: 30px;
-    color: #1e293b;
+.comunidade-topo h1 { font-size: 26px; 
+    margin-bottom: 8px; 
+    color: var(--cor-titulo); 
 }
 
-.comunidade-topo h1 {
-    font-size: 26px;
-    margin-bottom: 8px;
+.comunidade-topo p { 
+    color: var(--cor-texto); 
+    font-size: 14px; 
 }
 
-.comunidade-topo p {
-    color: #4b5563;
-    font-size: 14px;
+.publicacoes h2 { 
+    color: var(--cor-titulo); 
+    font-size: 21px; 
 }
 
-.criar-post,
-.post {
-    background-color: #ffffff;
-    border: 1px solid #d1d5db;
-    border-radius: 12px;
-    padding: 22px;
-    margin-bottom: 25px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-    font-family: Arial, sans-serif;
+.dropdown { 
+    position: relative; 
+    display: inline-block; 
+    margin-bottom: 16px; 
 }
 
-.criar-post h2,
-.publicacoes h2 {
-    color: #1e293b;
-    font-size: 21px;
-    margin-bottom: 20px;
+.dropdown-menu { display: none; 
+    position: absolute; 
+    left: 0; top: 100%; 
+    z-index: 5; 
+    min-width: 180px; 
+    margin: 4px 0 0; 
+    padding: 6px; 
+    list-style: none; 
+    background: var(--cor-superficie); 
+    border: 1px solid var(--cor-borda); 
+    border-radius: 8px; 
+    box-shadow: var(--sombra); 
 }
 
-#form-post {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+.dropdown.aberto .dropdown-menu { 
+    display: block; 
 }
 
-#form-post input,
-#form-post select,
-#form-post textarea,
-#pesquisa-post,
-.form-comentario input {
-    background-color: #f9fafb;
-    border: 1px solid #d1d5db;
-    border-radius: 8px;
-    padding: 13px;
-    color: #1f2937;
-    font-family: Arial, sans-serif;
-    outline: none;
+.dropdown-menu button { 
+    width: 100%; 
+    text-align: left; 
+    background: none; 
+    border: 0; 
+    padding: 8px; 
+    cursor: pointer; 
+    color: var(--cor-titulo); 
+    border-radius: 6px; 
+    font: inherit; 
 }
 
-#form-post input:focus,
-#form-post select:focus,
-#form-post textarea:focus,
-#pesquisa-post:focus,
-.form-comentario input:focus {
-    border-color: #8b5cf6;
+.dropdown-menu button:hover { 
+    background: var(--cor-destaque); 
+    color: var(--cor-branco); 
 }
 
-#form-post textarea {
-    min-height: 100px;
-    resize: vertical;
+.lista-posts { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
 }
 
-#form-post button,
-.form-comentario button {
-    background-color: #8b5cf6;
-    color: white;
-    border: none;
-    padding: 12px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-weight: bold;
+.post-topo { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+    margin-bottom: 14px; 
 }
 
-#form-post button:hover,
-.form-comentario button:hover {
-    background-color: #7444db;
+.post-topo img { 
+    width: 44px; 
+    height: 44px; 
+    border-radius: 50%; 
+    object-fit: cover; 
 }
 
-.filtros {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 18px;
+.post-topo h3 { 
+    margin: 0; 
+    color: var(--cor-titulo); 
 }
 
-.filtro {
-    background-color: #ffffff;
-    color: #1f2937;
-    border: 1px solid #d1d5db;
-    padding: 9px 17px;
-    border-radius: 20px;
-    cursor: pointer;
+.post-topo span { 
+    color: var(--cor-destaque); 
+    font-size: 13px; 
 }
 
-.filtro:hover,
-.filtro.ativo {
-    background-color: #8b5cf6;
-    color: white;
-    border-color: #8b5cf6;
+.texto-post { 
+    line-height: 1.6; 
 }
 
-#pesquisa-post {
-    width: 100%;
-    margin-bottom: 22px;
-    box-sizing: border-box;
+.post-acoes { 
+    display: flex; 
+    gap: 16px; 
+    border-top: 1px solid var(--cor-borda); 
+    padding-top: 12px; 
 }
 
-.post-info {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 20px;
-    gap: 10px;
+.post-acoes button { 
+    background: none; 
+    border: 0; 
+    cursor: pointer; 
+    color: var(--cor-texto-suave); 
+    font: inherit; 
 }
 
-.post-info h3 {
-    color: #1f2937;
-    margin-bottom: 7px;
+.post-acoes button:hover { 
+    color: var(--cor-destaque); 
 }
 
-.post-info span {
-    color: #8b5cf6;
-    font-size: 13px;
+.post-acoes .curtido { 
+    color: var(--cor-destaque); 
+    font-weight: bold; 
 }
 
-.post-info small {
-    color: #6b7280;
+.curtir.animar { 
+    animation: pulo 0.4s ease; }
+
+@keyframes pulo { 0% { transform: scale(1); } 50% { transform: scale(1.35); } 100% { transform: scale(1); } }
+
+.comentarios { 
+    margin-top: 14px; 
+    border-top: 1px solid var(--cor-borda); 
+    padding-top: 12px; 
 }
 
-.post > p {
-    color: #4b5563;
-    line-height: 1.6;
-    margin-bottom: 20px;
+comentarios[hidden] { 
+    display: none; 
 }
 
-.post-acoes {
-    display: flex;
-    gap: 20px;
-    border-top: 1px solid #e5e7eb;
-    padding-top: 15px;
+.form-comentario { 
+    display: flex; 
+    gap: 8px; 
+    flex-wrap: wrap; 
+    align-items: flex-start; 
 }
 
-.post-acoes button {
-    background: none;
-    border: none;
-    color: #6b7280;
-    cursor: pointer;
+.form-comentario .campo { 
+    flex: 1; 
+    min-width: 180px; 
 }
 
-.post-acoes button:hover {
-    color: #8b5cf6;
+.lista-comentarios p { 
+    font-size: 14px; 
+    margin: 0 0 10px; 
 }
 
-.post-acoes .curtido {
-    color: #8b5cf6;
-}
-
-.comentarios {
-    margin-top: 20px;
-    border-top: 1px solid #e5e7eb;
-    padding-top: 15px;
-}
-
-.form-comentario {
-    display: flex;
-    gap: 10px;
-}
-
-.form-comentario input {
-    flex: 1;
-    min-width: 0;
-}
-
-.lista-comentarios p {
-    color: #4b5563;
-    font-size: 14px;
-    margin-bottom: 12px;
-}
-
-.publicacoes {
-    color: #1e293b;
-}
-
-@media (max-width: 600px) {
-    .comunidade {
+@media (max-width: 600px) { 
+    .comunidade { 
         padding: 0 15px;
+     } 
     }
-
-    .post-info {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .form-comentario {
-        flex-direction: column;
-    }
-}

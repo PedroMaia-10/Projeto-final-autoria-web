@@ -401,3 +401,222 @@ main{
 #titulo-avaliacoes{
     color: #1e293b;
 }
+
+:root {
+    --cor-titulo: #1e293b;
+    --cor-texto: #4b5563;
+    --cor-texto-suave: #5b6472;
+    --cor-superficie: #ffffff;
+    --cor-header: #171923;
+    --cor-borda: #d1d5db;
+    --cor-destaque: #6d28d9;
+    --cor-destaque-hover: #5b21b6;
+    --cor-sucesso: #15803d;
+    --cor-erro: #b91c1c;
+    --cor-alerta: #b45309;
+    --cor-branco: #ffffff;
+    --fonte-base: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    --raio: 12px;
+    --sombra: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.bloco { 
+  background: var(--cor-superficie); 
+  border: 1px solid var(--cor-borda); 
+  border-radius: var(--raio); 
+  padding: 22px; 
+  margin-bottom: 25px; 
+  box-shadow: var(--sombra); 
+  font-family: var(--fonte-base); 
+}
+
+.bloco h2 { 
+  color: var(--cor-titulo); 
+  font-size: 21px; 
+  margin-top: 0; 
+}
+
+.bloco p, .bloco li, .bloco dd { 
+  color: var(--cor-texto); 
+}
+
+.form-grid { 
+  display: grid; 
+  grid-template-columns: 
+  1fr; gap: 14px; 
+}
+
+@media (min-width: 700px) 
+{ .form-grid 
+  { grid-template-columns: 1fr 1fr; 
+  } .campo-largo { 
+  grid-column: 1 / -1; } 
+}
+
+fieldset { 
+  border: 1px solid var(--cor-borda); 
+  border-radius: 8px; 
+  padding: 14px; 
+  margin: 0 0 16px; 
+  min-width: 0; 
+}
+
+legend { 
+  font-weight: bold; 
+  color: var(--cor-titulo); 
+  padding: 0 6px; 
+}
+
+.campo { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 5px; 
+  min-width: 0; 
+}
+
+.campo label, .grupo-radio > span { 
+  font-size: 14px; 
+  font-weight: 600; 
+  color: var(--cor-titulo); 
+}
+
+.campo input, .campo select, .campo textarea { 
+  padding: 11px; 
+  border: 1px solid var(--cor-borda); 
+  border-radius: 8px; 
+  background: #f9fafb; 
+  color: var(--cor-titulo); 
+  font: inherit; 
+}
+
+.campo textarea { 
+  min-height: 100px; 
+  resize: vertical; 
+}
+
+.campo input:hover, .campo select:hover, .campo textarea:hover { 
+  border-color: var(--cor-destaque); 
+}
+
+.campo input:focus, .campo select:focus, .campo textarea:focus, button:focus-visible, a:focus-visible { 
+  outline: 3px solid var(--cor-destaque); 
+  outline-offset: 2px; 
+}
+
+.campo input:invalid:not(:placeholder-shown), .campo textarea:invalid:not(:placeholder-shown) { 
+  border-color: var(--cor-erro); 
+}
+
+.campo .invalido { 
+  border-color: var(--cor-erro); 
+  background: #fef2f2; 
+}
+
+.erro { 
+  color: var(--cor-erro); 
+  font-size: 13px; 
+  min-height: 1em; 
+}
+
+.sucesso { 
+  background: #dcfce7; 
+  color: #14532d; 
+  border: 1px solid var(--cor-sucesso); 
+  border-radius: 8px; 
+  padding: 10px 14px; 
+  margin-top: 14px; 
+}
+
+.sucesso[hidden] { 
+  display: none; 
+}
+
+.opcoes { 
+  display: flex; 
+  gap: 16px; 
+  flex-wrap: wrap; 
+}
+
+.opcoes label { 
+  font-weight: normal; 
+  display: flex; 
+  gap: 6px; 
+  align-items: center; 
+}
+
+.botoes { 
+  display: flex; 
+  gap: 10px; 
+  flex-wrap: wrap; 
+}
+
+.btn { 
+  background: var(--cor-destaque); 
+  color: var(--cor-branco); 
+  border: 0; 
+  border-radius: 8px; 
+  padding: 11px 18px; 
+  font-weight: bold; 
+  cursor: pointer; 
+}
+
+.btn:hover { 
+  background: var(--cor-destaque-hover); 
+}
+
+.btn-sec { 
+  background: var(--cor-superficie); 
+  color: var(--cor-titulo); 
+  border: 1px solid var(--cor-borda); 
+}
+
+.btn-sec:hover { 
+  background: #e5e7eb; 
+}
+
+.tabela-wrap { 
+  overflow-x: auto; 
+}
+
+table { 
+  width: 100%; 
+  border-collapse: collapse; 
+}
+
+caption { 
+  text-align: left; 
+  font-weight: bold; 
+  color: var(--cor-titulo); 
+  padding-bottom: 8px; 
+}
+
+th, td { 
+  padding: 10px; 
+  border-bottom: 1px solid var(--cor-borda); 
+  text-align: left; color: var(--cor-texto); 
+}
+
+thead th { 
+  background: var(--cor-header); 
+  color: var(--cor-branco); 
+}
+
+tbody tr:hover { 
+  background: #f3f4f6; 
+}
+
+.animar-entrada { 
+  animation: entrada 0.5s ease; 
+}
+
+@keyframes entrada { 
+  from { 
+    opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+.visualmente-oculto { 
+  position: absolute; 
+  width: 1px; 
+  height: 1px; 
+  overflow: hidden; 
+  clip: rect(0 0 0 0); 
+  white-space: nowrap; }
