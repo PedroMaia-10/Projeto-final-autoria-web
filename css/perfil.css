@@ -1,59 +1,43 @@
 
 :root {
-    --perfil-roxo: #8b5cf6;
-    --perfil-roxo-hover: #7040d8;
-    --perfil-fundo: #eef1f6;
-    --perfil-branco: #ffffff;
-    --perfil-texto: #171923;
-    --perfil-borda: #cccccc;
-    --perfil-erro: #d93025;
-    --perfil-sucesso: #25803c;
-    --perfil-fonte: system-ui, Arial, sans-serif;
+    --roxo: #8b5cf6;
+    --roxo-hover: #7040d8;
+    --branco: #ffffff;
+    --texto: #171923;
+    --borda: #cccccc;
+    --erro: #d93025;
+    --sucesso: #25803c;
 }
 
-/* Área principal do perfil */
 .container-perfil {
     width: 90%;
-    max-width: 850px;
+    max-width: 900px;
     margin: 30px auto;
-    flex: 1;
-    font-family: var(--perfil-fonte);
-    color: var(--perfil-texto);
 }
 
-/* Apresentação */
 .perfil-apresentacao {
-    background-color: var(--perfil-branco);
-    padding: 25px;
-    border-radius: 12px;
-    margin-bottom: 20px;
-    box-shadow: 0 2px 8px #00000012;
+    text-align: center;
+    margin-bottom: 25px;
 }
 
 .perfil-apresentacao h1 {
-    margin-bottom: 12px;
+    color: var(--texto);
+    margin-bottom: 10px;
 }
 
 .perfil-apresentacao p {
-    line-height: 1.6;
+    color: #555555;
 }
 
-/* Formulário */
 .dados-perfil,
 .jogos-favoritos {
-    background-color: var(--perfil-branco);
+    background-color: var(--branco);
     padding: 25px;
-    border-radius: 12px;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
     box-shadow: 0 2px 8px #00000012;
 }
 
-.dados-perfil h2,
-.jogos-favoritos h2 {
-    margin-bottom: 20px;
-}
-
-/* Organização dos campos */
 #formPerfil {
     display: flex;
     flex-direction: column;
@@ -61,143 +45,134 @@
 }
 
 #formPerfil fieldset {
-    border: 1px solid var(--perfil-borda);
+    border: 1px solid var(--borda);
     border-radius: 8px;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+    padding: 18px;
 }
 
 #formPerfil legend {
+    color: var(--roxo);
     font-weight: bold;
     padding: 0 8px;
 }
 
-/* Campos de texto */
-#formPerfil input[type="text"],
-#formPerfil input[type="email"],
-#formPerfil input[type="password"],
-#formPerfil input[type="tel"],
+#formPerfil label {
+    display: block;
+    margin: 12px 0 6px;
+    color: var(--texto);
+}
+
+#formPerfil input:not([type="radio"]):not([type="checkbox"]),
 #formPerfil select,
 #formPerfil textarea {
     width: 100%;
-    padding: 12px;
-    border: 1px solid var(--perfil-borda);
-    border-radius: 7px;
-    font-family: var(--perfil-fonte);
+    padding: 11px;
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+    font-family: inherit;
     font-size: 15px;
-    background-color: var(--perfil-branco);
 }
 
-/* Área de texto */
 #formPerfil textarea {
-    min-height: 110px;
     resize: vertical;
+    min-height: 100px;
 }
 
-/* Foco dos campos */
 #formPerfil input:focus,
 #formPerfil select:focus,
 #formPerfil textarea:focus {
-    outline: 2px solid var(--perfil-roxo);
-    border-color: var(--perfil-roxo);
+    outline: 2px solid var(--roxo);
+    border-color: var(--roxo);
 }
 
-/* Opções de plataforma e novidades */
 #formPerfil input[type="radio"],
 #formPerfil input[type="checkbox"] {
-    accent-color: var(--perfil-roxo);
+    accent-color: var(--roxo);
     margin-right: 6px;
 }
 
-/* Efeito nos campos inválidos */
-#formPerfil .campo-invalido {
-    border: 2px solid var(--perfil-erro);
-    background-color: #fff5f5;
+#formPerfil input[type="radio"] + label,
+#formPerfil input[type="checkbox"] + label {
+    display: inline-block;
+    margin-right: 15px;
 }
 
-/* Mensagens de erro */
+#formPerfil input:invalid:not(:placeholder-shown),
+#formPerfil textarea:invalid:not(:placeholder-shown) {
+    border-color: var(--erro);
+}
+
+.campo-invalido {
+    border: 1px solid var(--erro) !important;
+}
+
 .erro-campo {
-    color: var(--perfil-erro);
+    display: block;
+    color: var(--erro);
     font-size: 13px;
-    margin-top: -5px;
+    margin-top: 5px;
 }
 
-/* Botões */
-.botoes-perfil {
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-}
-
-.botoes-perfil button {
-    background-color: var(--perfil-roxo);
-    color: var(--perfil-branco);
+#formPerfil button {
+    padding: 12px 20px;
     border: none;
-    padding: 12px 22px;
-    border-radius: 7px;
+    border-radius: 6px;
+    background-color: var(--roxo);
+    color: var(--branco);
     font-size: 15px;
     cursor: pointer;
-    transition: background-color 0.3s, transform 0.3s;
 }
 
-.botoes-perfil button:hover {
-    background-color: var(--perfil-roxo-hover);
-    transform: translateY(-2px);
+#formPerfil button:hover {
+    background-color: var(--roxo-hover);
 }
 
-.botoes-perfil button:focus {
-    outline: 3px solid var(--perfil-roxo-hover);
-    outline-offset: 3px;
+#formPerfil button:focus {
+    outline: 2px solid var(--texto);
 }
 
-/* Mensagem de sucesso */
 #mensagem {
-    color: var(--perfil-sucesso);
+    color: var(--sucesso);
     font-weight: bold;
-    padding: 5px 0;
+    text-align: center;
 }
 
-/* Animação acionada pelo JavaScript */
-.animacao-sucesso {
-    animation: aparecer 0.5s ease;
+.jogos-favoritos h2 {
+    color: var(--texto);
+    margin-bottom: 15px;
 }
 
-@keyframes aparecer {
-    from {
-        opacity: 0;
-        transform: translateY(10px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+.jogos-favoritos ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
 }
 
-/* Responsividade */
+.jogos-favoritos li {
+    background-color: #f1f1f1;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    color: var(--texto);
+    text-align: left;
+}
+
 @media (max-width: 650px) {
     .container-perfil {
-        width: 94%;
-        margin: 20px auto;
+        width: 95%;
     }
 
     .dados-perfil,
-    .jogos-favoritos,
-    .perfil-apresentacao {
-        padding: 18px;
-    }
-
-    #formPerfil fieldset {
+    .jogos-favoritos {
         padding: 15px;
     }
 
-    .botoes-perfil {
-        flex-direction: column;
+    #formPerfil fieldset {
+        padding: 12px;
     }
 
-    .botoes-perfil button {
+    #formPerfil button {
         width: 100%;
     }
 }
+
