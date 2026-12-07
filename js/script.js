@@ -254,3 +254,74 @@ function limparErros(form) {
         });
     }
 })();
+
+
+
+// Página de Perfil
+
+const formPerfil = document.getElementById('formPerfil');
+
+if (formPerfil) {
+
+    const mensagem = document.getElementById('mensagem');
+
+    function validarPerfil(evento) {
+        evento.preventDefault();
+
+        const nome = document.getElementById('nome');
+        const email = document.getElementById('email');
+        const senha = document.getElementById('senha');
+        const telefone = document.getElementById('telefone');
+        const genero = document.getElementById('genero');
+        const biografia = document.getElementById('biografia');
+        const plataforma = formPerfil.querySelector('input[name="plataforma"]:checked');
+
+        mensagem.textContent = '';
+
+        if (nome.value.trim().length < 3) {
+            mensagem.textContent = 'Digite um nome com pelo menos 3 letras.';
+            return;
+        }
+
+        if (!email.validity.valid) {
+            mensagem.textContent = 'Digite um e-mail válido.';
+            return;
+        }
+
+        if (senha.value.length < 6) {
+            mensagem.textContent = 'A senha deve ter pelo menos 6 caracteres.';
+            return;
+        }
+
+        if (!telefone.validity.valid || telefone.value === '') {
+            mensagem.textContent = 'Digite um telefone válido.';
+            return;
+        }
+
+        if (genero.value === '') {
+            mensagem.textContent = 'Escolha seu gênero favorito.';
+            return;
+        }
+
+        if (!plataforma) {
+            mensagem.textContent = 'Escolha uma plataforma.';
+            return;
+        }
+
+        if (biografia.value.trim().length < 5) {
+            mensagem.textContent = 'Escreva um pouco sobre você.';
+            return;
+        }
+
+        mensagem.textContent = 'Perfil preenchido com sucesso!';
+        formPerfil.reset();
+    }
+
+    formPerfil.addEventListener('submit', validarPerfil);
+
+    formPerfil.addEventListener('reset', function(evento) {
+        if (!confirm('Deseja limpar o formulário?')) {
+            evento.preventDefault();
+        }
+    });
+}
