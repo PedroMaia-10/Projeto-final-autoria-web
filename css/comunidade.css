@@ -132,7 +132,7 @@
     padding-top: 12px; 
 }
 
-comentarios[hidden] { 
+.comentarios[hidden] { 
     display: none; 
 }
 
