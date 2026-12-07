@@ -378,3 +378,15 @@
 .nova-avaliacao strong {
     color: #7041d8;
 }
+
+.nota-review-ruim{
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: orangered;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 5px 8px;
+    border-radius: 6px;
+}
