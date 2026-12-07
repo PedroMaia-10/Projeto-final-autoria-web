@@ -298,3 +298,83 @@
         grid-template-columns: 1fr;
     }
 }
+
+
+.formulario-avaliacao {
+    background: #f5f5f5;
+    padding: 30px;
+    border-radius: 12px;
+    margin: 35px 0;
+    border: 1px solid #ddd;
+}
+
+.formulario-avaliacao h2 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.formulario-avaliacao p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+#form-avaliacao {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#form-avaliacao label {
+    color: #333;
+    font-weight: bold;
+}
+
+#form-avaliacao input,
+#form-avaliacao select,
+#form-avaliacao textarea {
+    padding: 12px;
+    background: white;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+#form-avaliacao textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#form-avaliacao button {
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#form-avaliacao button:hover {
+    background: #7041d8;
+}
+
+.nova-avaliacao {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.nova-avaliacao h3 {
+    color: #222;
+}
+
+.nova-avaliacao p {
+    color: #555;
+    margin: 10px 0;
+}
+
+.nova-avaliacao strong {
+    color: #7041d8;
+}

@@ -16,33 +16,27 @@
 
 <body>
 
-    <header>
+        <header>
         <nav aria-label="Menu principal">
-
-            <h2>Game Reviews</h2>
-
-            <ul>
-                <li>
-                    <a href="index.html">Início</a>
-                </li>
-
-                <li>
-                    <a href="reviews.html">Reviews</a>
-                </li>
-
-                <li>
-                    <a href="jogos.html">Jogos</a>
-                </li>
-
-                <li>
-                    <a href="comunidade.html">Comunidade</a>
-                </li>
-
-                <li>
-                    <a href="perfil.html" aria-current="page">Perfil</a>
-                </li>
+            <ul class="links">
+                <li><a href="index.html" aria-current="page">Início</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="jogos.html">Jogos</a></li>
+                <li><a href="comunidade.html">Comunidade</a></li>
             </ul>
 
+            <form class="pesquisa" action="#" method="get" role="search">
+                <label for="busca" class="visualmente-oculto">Pesquisar no site</label>
+                <input type="text" id="busca" name="busca" placeholder="Pesquisar...">
+            </form>
+        
+            <ul class="lista">
+                <li>
+                    <a href="perfil.html">
+                        <img class="foto-perfil" src="imagens/foto de perfil.jpg" alt="Foto de perfil">
+                    </a>
+                </li>
+            </ul>
         </nav>
     </header>
 
@@ -241,10 +235,9 @@
     </main>
 
     <footer>
-
-        <p>Game Reviews - Projeto de Autoria Web</p>
-
-    </footer>
-
+                <h3>Game Reviews</h3>
+                <p>Seu espaço para descobrir e avaliar jogos.</p>
+                <p>Projeto desenvolvido para a disciplina de autoria web</p>
+            </footer>
 </body>
 </html>
