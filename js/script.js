@@ -235,9 +235,6 @@ function limparErros(form) {
 })();
 
 
-
-// Página de Perfil
-
 const formPerfil = document.getElementById('formPerfil');
 
 if (formPerfil) {
