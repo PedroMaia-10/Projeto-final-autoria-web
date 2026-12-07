@@ -37,27 +37,6 @@ function limparErros(form) {
     form.querySelectorAll('.erro').forEach((e) => { e.textContent = ''; });
 }
 
-document.querySelectorAll('.btn-analises').forEach((botao) => {
-    botao.addEventListener('click', () => {
-        window.location.href = 'reviews.html';
-    });
-});
-
-function mostrarErro(campo, mensagem) {
-    campo.classList.add('invalido');
-    campo.setAttribute('aria-invalid', 'true');
-    const erro = document.getElementById('erro-' + campo.id);
-    if (erro) erro.textContent = mensagem;
-}
-
-function limparErros(form) {
-    form.querySelectorAll('.invalido').forEach((c) => {
-        c.classList.remove('invalido');
-        c.removeAttribute('aria-invalid');
-    });
-    form.querySelectorAll('.erro').forEach((e) => { e.textContent = ''; });
-}
-
 (() => {
     document.querySelectorAll('.btn-analises').forEach((botao) => {
         botao.addEventListener('click', () => {
@@ -129,7 +108,7 @@ function limparErros(form) {
 
     const formPost = document.getElementById('form-post');
 
-    if (formPost) {
+     if (formPost) {
         const msgSucesso = document.getElementById('sucesso-post');
         const listaPosts = document.getElementById('lista-posts');
         const campoBusca = document.getElementById('pesquisa-post');
@@ -191,7 +170,7 @@ function limparErros(form) {
             msgSucesso.hidden = true;
         });
 
-        const dropdown = document.getElementById('dropdown-categoria');
+    const dropdown = document.getElementById('dropdown-categoria');
         const botaoDropdown = dropdown.querySelector('.dropdown-botao');
         botaoDropdown.addEventListener('click', () => {
             const aberto = dropdown.classList.toggle('aberto');
