@@ -1,0 +1,203 @@
+
+:root {
+    --perfil-roxo: #8b5cf6;
+    --perfil-roxo-hover: #7040d8;
+    --perfil-fundo: #eef1f6;
+    --perfil-branco: #ffffff;
+    --perfil-texto: #171923;
+    --perfil-borda: #cccccc;
+    --perfil-erro: #d93025;
+    --perfil-sucesso: #25803c;
+    --perfil-fonte: system-ui, Arial, sans-serif;
+}
+
+/* Área principal do perfil */
+.container-perfil {
+    width: 90%;
+    max-width: 850px;
+    margin: 30px auto;
+    flex: 1;
+    font-family: var(--perfil-fonte);
+    color: var(--perfil-texto);
+}
+
+/* Apresentação */
+.perfil-apresentacao {
+    background-color: var(--perfil-branco);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.perfil-apresentacao h1 {
+    margin-bottom: 12px;
+}
+
+.perfil-apresentacao p {
+    line-height: 1.6;
+}
+
+/* Formulário */
+.dados-perfil,
+.jogos-favoritos {
+    background-color: var(--perfil-branco);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.dados-perfil h2,
+.jogos-favoritos h2 {
+    margin-bottom: 20px;
+}
+
+/* Organização dos campos */
+#formPerfil {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#formPerfil fieldset {
+    border: 1px solid var(--perfil-borda);
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#formPerfil legend {
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+/* Campos de texto */
+#formPerfil input[type="text"],
+#formPerfil input[type="email"],
+#formPerfil input[type="password"],
+#formPerfil input[type="tel"],
+#formPerfil select,
+#formPerfil textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--perfil-borda);
+    border-radius: 7px;
+    font-family: var(--perfil-fonte);
+    font-size: 15px;
+    background-color: var(--perfil-branco);
+}
+
+/* Área de texto */
+#formPerfil textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* Foco dos campos */
+#formPerfil input:focus,
+#formPerfil select:focus,
+#formPerfil textarea:focus {
+    outline: 2px solid var(--perfil-roxo);
+    border-color: var(--perfil-roxo);
+}
+
+/* Opções de plataforma e novidades */
+#formPerfil input[type="radio"],
+#formPerfil input[type="checkbox"] {
+    accent-color: var(--perfil-roxo);
+    margin-right: 6px;
+}
+
+/* Efeito nos campos inválidos */
+#formPerfil .campo-invalido {
+    border: 2px solid var(--perfil-erro);
+    background-color: #fff5f5;
+}
+
+/* Mensagens de erro */
+.erro-campo {
+    color: var(--perfil-erro);
+    font-size: 13px;
+    margin-top: -5px;
+}
+
+/* Botões */
+.botoes-perfil {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.botoes-perfil button {
+    background-color: var(--perfil-roxo);
+    color: var(--perfil-branco);
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.botoes-perfil button:hover {
+    background-color: var(--perfil-roxo-hover);
+    transform: translateY(-2px);
+}
+
+.botoes-perfil button:focus {
+    outline: 3px solid var(--perfil-roxo-hover);
+    outline-offset: 3px;
+}
+
+/* Mensagem de sucesso */
+#mensagem {
+    color: var(--perfil-sucesso);
+    font-weight: bold;
+    padding: 5px 0;
+}
+
+/* Animação acionada pelo JavaScript */
+.animacao-sucesso {
+    animation: aparecer 0.5s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsividade */
+@media (max-width: 650px) {
+    .container-perfil {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .dados-perfil,
+    .jogos-favoritos,
+    .perfil-apresentacao {
+        padding: 18px;
+    }
+
+    #formPerfil fieldset {
+        padding: 15px;
+    }
+
+    .botoes-perfil {
+        flex-direction: column;
+    }
+
+    .botoes-perfil button {
+        width: 100%;
+    }
+}
